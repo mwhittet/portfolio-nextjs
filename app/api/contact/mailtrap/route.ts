@@ -1,7 +1,7 @@
 import { createElement } from 'react';
 import { NextResponse } from 'next/server';
 import { MailtrapClient } from 'mailtrap';
-import { render } from '@react-email/render';
+import { render } from 'react-email';
 import { ContactFormType } from '@/app/types';
 import ContactEmail from '@/app/ui/contactEmail';
 

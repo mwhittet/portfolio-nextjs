@@ -6,7 +6,7 @@ import {
   Section,
   Tailwind,
   Text,
-} from '@react-email/components';
+} from 'react-email';
 import { ContactFormType } from '@/app/types';
 
 export default function ContactEmail(props: ContactFormType): ReactElement {
